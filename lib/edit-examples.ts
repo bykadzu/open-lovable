@@ -104,6 +104,93 @@ import { motion } from 'framer-motion';
 // ... rest of Hero with motion animations
 </file>
 
+### Example 6a: Add Data Table
+USER: "Add a data table to display users"
+
+CORRECT APPROACH:
+1. Create UsersTable.jsx component
+2. Import @tanstack/react-table
+3. Add to parent component (e.g., Dashboard.jsx or App.jsx)
+4. System will auto-install @tanstack/react-table
+
+EXPECTED OUTPUT:
+<file path="src/components/UsersTable.jsx">
+import { useReactTable, getCoreRowModel, flexRender } from '@tanstack/react-table';
+// ... table component with sorting, filtering
+</file>
+
+<file path="src/App.jsx">
+// Import and add <UsersTable /> where needed
+import UsersTable from './components/UsersTable';
+// ... existing code with table added
+</file>
+
+### Example 6b: Add Date Picker
+USER: "Add a date picker to the booking form"
+
+CORRECT APPROACH:
+1. Import react-day-picker in BookingForm.jsx
+2. Use DayPicker component
+3. System will auto-install react-day-picker
+
+EXPECTED OUTPUT:
+<file path="src/components/BookingForm.jsx">
+import { DayPicker } from 'react-day-picker';
+import 'react-day-picker/dist/style.css';
+// ... form with date picker
+</file>
+
+### Example 6c: Add Drag and Drop
+USER: "Make the task list draggable"
+
+CORRECT APPROACH:
+1. Import @dnd-kit/core and @dnd-kit/sortable in TaskList.jsx
+2. Wrap with DndContext and use SortableContext
+3. System will auto-install dnd-kit packages
+
+EXPECTED OUTPUT:
+<file path="src/components/TaskList.jsx">
+import { DndContext, closestCenter } from '@dnd-kit/core';
+import { SortableContext, verticalListSortingStrategy } from '@dnd-kit/sortable';
+// ... draggable task list
+</file>
+
+### Example 6d: Add Charts
+USER: "Add a line chart to show analytics"
+
+CORRECT APPROACH:
+1. Create AnalyticsChart.jsx component
+2. Import recharts components
+3. Add to Analytics page
+4. System will auto-install recharts
+
+EXPECTED OUTPUT:
+<file path="src/components/AnalyticsChart.jsx">
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'recharts';
+// ... chart component with data visualization
+</file>
+
+### Example 6e: Add Command Palette
+USER: "Add a command palette for quick navigation"
+
+CORRECT APPROACH:
+1. Create CommandPalette.jsx component
+2. Import cmdk Command component
+3. Add to App.jsx with keyboard shortcut
+4. System will auto-install cmdk
+
+EXPECTED OUTPUT:
+<file path="src/components/CommandPalette.jsx">
+import { Command } from 'cmdk';
+// ... command palette with search and actions
+</file>
+
+<file path="src/App.jsx">
+// Import and add command palette with Cmd+K trigger
+import CommandPalette from './components/CommandPalette';
+// ... existing code with palette added
+</file>
+
 ### Example 7: Remove Element
 USER: "Remove start deploying button"
 

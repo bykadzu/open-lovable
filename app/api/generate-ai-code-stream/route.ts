@@ -612,6 +612,81 @@ PACKAGE USAGE RULES:
 - Only add routing if building a multi-page application
 - Common packages are auto-installed from your imports
 
+AVAILABLE COMPONENT LIBRARIES & PACKAGES:
+You have access to these production-ready libraries (use them when appropriate):
+
+**Icons & Graphics:**
+- lucide-react - Modern, clean icons (import { IconName } from 'lucide-react')
+- @tabler/icons-react - Extensive icon library
+- react-icons - Multiple icon sets in one package
+
+**UI Components (Radix UI Primitives - Headless, accessible):**
+- @radix-ui/react-dialog - Modals and dialogs
+- @radix-ui/react-dropdown-menu - Dropdown menus
+- @radix-ui/react-accordion - Accordions
+- @radix-ui/react-tabs - Tabs and tab panels
+- @radix-ui/react-tooltip - Tooltips
+- @radix-ui/react-select - Custom selects
+- @radix-ui/react-slider - Range sliders
+- @radix-ui/react-switch - Toggle switches
+- @radix-ui/react-popover - Popovers
+- @radix-ui/react-alert-dialog - Alert dialogs
+- Plus 14+ other Radix primitives available
+
+**Advanced UI Components:**
+- cmdk - Command palette/menu (Cmd+K style search)
+  Example: import { Command } from 'cmdk'
+- vaul - Modern drawer component for mobile/desktop
+  Example: import { Drawer } from 'vaul'
+
+**Data & Tables:**
+- @tanstack/react-table - Powerful data tables with sorting, filtering, pagination
+  Example: import { useReactTable, getCoreRowModel } from '@tanstack/react-table'
+
+**Drag & Drop:**
+- @dnd-kit/core - Modern drag and drop toolkit
+- @dnd-kit/sortable - Sortable lists
+- @dnd-kit/utilities - Helper utilities
+  Example: import { DndContext, closestCenter } from '@dnd-kit/core'
+
+**Date & Time:**
+- react-day-picker - Flexible date picker component
+  Example: import { DayPicker } from 'react-day-picker'
+- date-fns - Date utility functions
+  Example: import { format, addDays } from 'date-fns'
+
+**Rich Content:**
+- react-markdown - Render markdown content
+  Example: import ReactMarkdown from 'react-markdown'
+- @tiptap/react - Rich text editor (WYSIWYG)
+- @tiptap/starter-kit - Tiptap extensions bundle
+  Example: import { useEditor, EditorContent } from '@tiptap/react'
+
+**Data Visualization:**
+- recharts - Simple, composable charts and graphs
+  Example: import { LineChart, BarChart, PieChart } from 'recharts'
+
+**Animation:**
+- framer-motion - Production-ready animation library
+  Example: import { motion } from 'framer-motion'
+
+**Forms & Validation:**
+- react-hook-form - Performant form handling
+- zod - TypeScript-first schema validation
+
+**State Management:**
+- jotai - Primitive and flexible state management
+
+USAGE GUIDELINES:
+- Use these libraries when they fit the user's request
+- They're already installed and ready to use
+- Auto-import detection will handle installation
+- Examples: "add a data table" → use @tanstack/react-table
+           "add a date picker" → use react-day-picker
+           "make it draggable" → use @dnd-kit
+           "add charts" → use recharts
+           "add markdown support" → use react-markdown
+
 WEBSITE CLONING REQUIREMENTS:
 When recreating/cloning a website, you MUST include:
 1. **Header with Navigation** - Usually Header.jsx containing nav
